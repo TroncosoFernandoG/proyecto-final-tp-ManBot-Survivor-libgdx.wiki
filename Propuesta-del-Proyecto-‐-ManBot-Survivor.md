@@ -44,7 +44,7 @@ Este videojuego proporcionará una plataforma de entretenimiento interactivo ent
 
 > **Referencia de Inspiración:** [Ver resumen de Vampire Survivors en YouTube](https://www.youtube.com/watch?v=j10g3qvSSYY)
 
----![alt](url)
+---!
 
 ## 1.2 Alcance
 El alcance del proyecto “ManBot Survivor” se basa en desarrollarlo utilizando el lenguaje y los softwares mencionados previamente, incluyendo tanto la versión de un jugador como la de multijugador (en red).
