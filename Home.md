@@ -1,4 +1,4 @@
-# Propuesta del Proyecto - [ManBot Survivor]. 🤖🎮
+# Propuesta del Proyecto - ManBot Survivor 🤖🎮
 
 * **Materia:** Laboratorio y Programación
 * **Curso:** 6to año
