@@ -192,7 +192,7 @@ Un escenario de tipo fábrica/instalación industrial robótica creado en Tiled 
 
 # 4. MODALIDAD DE RED
 
-El modo multijugador se implementará mediante una arquitectura **cliente-servidor** dedicada[cite: 3]. El servidor coordinará la lógica de la partida y controlará los estados principales del juego en red local LAN.
+El modo multijugador se implementará mediante una arquitectura **cliente-servidor** dedicada. El servidor coordinará la lógica de la partida y controlará los estados principales del juego en red local LAN.
 
 ### 🔄 Información sincronizada en tiempo real:
 * Posición (X/Y) y dirección de movimiento de ambos jugadores.
