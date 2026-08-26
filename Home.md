@@ -122,34 +122,54 @@ El equipo organizará el desarrollo del proyecto utilizando **GitHub** como cont
 ## 2.2 Gráficos o bocetos ilustrativos
 
 <img width="990" height="557" alt="va" src="https://github.com/user-attachments/assets/598410fa-786a-407e-be15-1d1d4bca1328" />
+
 * **Figura 1:** Referencia externa visual: Vampire Survivors (Inspiración del proyecto).
 
+
 <img width="700" height="400" alt="pixilart-drawing" src="https://github.com/user-attachments/assets/aacd72bc-d925-4b7c-9304-58cf0877f728" />
+
 * **Figura 2:** Imagen ilustrativa del juego "ManBot Survivor" (Alcance mínimo).
 
+
 <img width="222" height="222" alt="manbo" src="https://github.com/user-attachments/assets/83334ba6-c4bc-4808-87de-3ce4952ead1c" />
+
 * **Figura 3:** Sprite propio - **ManBot** (Robot equilibrado, alcance mínimo).
 
+
 <img width="304" height="225" alt="manbo2" src="https://github.com/user-attachments/assets/74b1ab84-b99e-4216-9ad0-6f794184f520" />
+
 * **Figura 4:** Sprite propio - **ShieldBot** (Robot de defensa, alcance deseable).
 
+
 <img width="304" height="225" alt="manbo3" src="https://github.com/user-attachments/assets/1657ec0a-75ac-4cf6-aee8-5d954b904207" />
+
 * **Figura 5:** Sprite propio - **SpeedBot** (Robot veloz, alcance deseable).
 
+
 <img width="304" height="225" alt="Enemigo 1" src="https://github.com/user-attachments/assets/01f7cd04-2d04-4702-8f68-05abe6d22368" />
+
 * **Figura 6:** Sprite propio - **Drone básico** (Enemigo estándar, alcance mínimo).
 
+
 <img width="377" height="330" alt="Enemigo 2" src="https://github.com/user-attachments/assets/f3ab899d-6b4b-4aa5-b8bf-9e422b14fd91" />
+
 * **Figura 7:** Sprite propio - **Robot tanque** (Enemigo lento de alta vida, alcance mínimo).
 
+
 <img width="377" height="330" alt="Enemigo 3" src="https://github.com/user-attachments/assets/776b0a0a-d2f4-4fc1-9ce3-05872fa87ca6" />
+
 * **Figura 8:** Sprite propio - **Nano-bot** (Enemigo en enjambre, alcance mínimo).
 
+
 <img width="377" height="416" alt="Enemigo 4" src="https://github.com/user-attachments/assets/438b0065-379f-46d8-af5b-acc676c2d0e7" />
+
 * **Figura 9:** Sprite propio - **Turret** (Robot estático de ataque a distancia, alcance deseable).
 
+
 <img width="360" height="489" alt="Enemigo 5" src="https://github.com/user-attachments/assets/12c6124d-df8f-4c7f-996e-d7c97170955d" />
+
 * **Figura 10:** Sprite propio - **Jefe Mecánico** (Enemigo final, alcance deseable/mínimo).
+
 
 ---
 
@@ -244,6 +264,6 @@ La XP se comparte equitativamente: al agarrar un chip, se añade al pozo común.
 * **Uso de Frameworks Profesionales:** Aplicación práctica de LibGDX (manejo del game loop, renderizado, cámaras y colisiones complejas).
 * **Gráficos e Identidad de Autor:** Creación de todo el apartado visual desde cero con Aseprite.
 * **Programación de Red Avanzada:** Implementación de arquitecturas cliente-servidor concurrentes con sincronización híbrida TCP/UDP en Java.
-* **Gestión de Proyectos Real:** Aplicación del flujo de trabajo Git y GitHub utilizando metodologías organizadas de branching y control de versiones![alt](url).
+* **Gestión de Proyectos Real:** Aplicación del flujo de trabajo Git y GitHub utilizando metodologías organizadas de branching y control de versiones.
 
 ---
