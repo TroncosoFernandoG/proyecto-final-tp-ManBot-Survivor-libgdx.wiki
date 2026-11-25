@@ -92,7 +92,7 @@ En caso de no llegar al alcance deseable, se tendrán como requerimientos mínim
 
 ### 🌐 Red y Multijugador (Sockets en Java)
 * **Arquitectura:** Cliente-servidor explícito sobre una red local LAN.
-* **Protocolos:** TCP para eventos críticos (conexión, subida de nivel, selección de mejoras, muerte, fin de partida) y UDP para actualizaciones rápidas (posiciones de jugadores, enemigos y proyectiles).
+* **Protocolos:** UDP para eventos críticos (conexión, subida de nivel, selección de mejoras, muerte, fin de partida) y para actualizaciones rápidas (posiciones de jugadores, enemigos y proyectiles).
 * **Sincronización:** Serialización de paquetes, control de concurrencia mediante hilos y manejo de desconexiones inesperadas.
 
 ---
@@ -176,7 +176,7 @@ El equipo organizará el desarrollo del proyecto utilizando **GitHub** como cont
 # 3. DESCRIPCIÓN DE LA PROPUESTA
 
 ### 🔌 Concepto y trama del juego
-El jugador controla a un robot llamado **ManBot** que se encuentra atrapado en una fábrica abandonada invadida por hordas de robots enemigos defectuosos. Su objetivo es sobrevivir el mayor tiempo posible destruyendo oleadas que aumentan en cantidad y dificultad con el paso de los minutos. A los 30 minutos aparece el jefe final mecánico; derrotarlo significa ganar la partida (15 minutos en el alcance mínimo con un jefe simplificado).
+El jugador controla a un robot llamado **ManBot** que se encuentra atrapado en una fábrica abandonada invadida por hordas de robots enemigos defectuosos. Su objetivo es sobrevivir el mayor tiempo posible destruyendo oleadas que aumentan en cantidad y dificultad con el paso de los minutos. A los 30 minutos aparece el jefe final mecánico; derrotarlo significa ganar la partida (8 minutos en el alcance mínimo con un jefe simplificado).
 
 ### 🖼️ Vista y aspecto gráfico
 Videojuego 2D con vista cenital (top-down). Gráficos en estilo pixel art creados con **Aseprite**. El mapa se diseñará utilizando **Software Tiled** con una estética de fábrica o instalación robótica industrial.
@@ -193,7 +193,7 @@ Videojuego 2D con vista cenital (top-down). Gráficos en estilo pixel art creado
 * **Combate automático:** El personaje ataca solo a los enemigos dentro del rango de sus armas activas.
 * **Recolección de XP:** Los enemigos derrotados sueltan chips de energía. Al juntar los necesarios, se sube de nivel.
 * **Selección de mejoras:** Al subir de nivel, el tiempo se detiene y se eligen entre tres opciones aleatorias de armas o pasivas.
-* **Escalado de dificultad:** Cada 5 minutos la cantidad de spawns y los atributos enemigos (vida, velocidad, daño) aumentan proporcionalmente.
+* **Escalado de dificultad:** Cada 2 minutos la cantidad de spawns y los atributos enemigos (vida, velocidad, daño) aumentan proporcionalmente.
 
 ### 🗺️ Diseño del mapa
 Un escenario de tipo fábrica/instalación industrial robótica creado en Tiled con paredes y obstáculos que bloquean el paso, sirviendo como herramientas tácticas para contener a las hordas de enemigos. La cámara seguirá la posición del jugador mediante un scroll fluido.
